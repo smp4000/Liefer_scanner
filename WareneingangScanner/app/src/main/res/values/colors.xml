@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#1565C0</color>
+    <color name="colorPrimaryDark">#003c8f</color>
+    <color name="colorAccent">#D32F2F</color>
+    <color name="background">#F5F5F5</color>
+    <color name="bottomBarBg">#FFFFFF</color>
+    <color name="snack_success">#388E3C</color>
+    <color name="snack_warning">#F57F17</color>
+    <color name="snack_error">#C62828</color>
+    <color name="badge_red">#D32F2F</color>
+</resources>

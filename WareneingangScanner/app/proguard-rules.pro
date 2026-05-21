@@ -1,0 +1,5 @@
+-keep class com.aralwelle.wareneingang.data.** { *; }
+-keepattributes Signature
+-keepattributes *Annotation*
+-dontwarn okhttp3.**
+-dontwarn okio.**

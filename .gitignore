@@ -1,0 +1,23 @@
+# PHP-Abhängigkeiten (nach Clone: composer install)
+vendor/
+
+# Zugangsdaten – niemals ins Repo
+config.php
+mail_config.php
+
+# Claude-Sitzungsdaten
+.claude/
+
+# Android Build-Artefakte
+WareneingangScanner/.gradle/
+WareneingangScanner/build/
+WareneingangScanner/app/build/
+WareneingangScanner/local.properties
+*.apk
+*.aab
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+Thumbs.db

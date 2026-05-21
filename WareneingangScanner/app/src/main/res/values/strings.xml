@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wareneingang Scanner</string>
+    <string name="hint_scan">Barcode scannen …</string>
+    <string name="hint_lieferant">Lieferant</string>
+    <string name="btn_send">📤 Senden &amp; PDF</string>
+    <string name="btn_new">🗑 Neu</string>
+    <string name="empty_hint">Noch keine Artikel – Barcode scannen oder eingeben</string>
+    <string name="history_empty">Kein Verlauf vorhanden</string>
+    <string name="menu_history">Verlauf</string>
+</resources>
